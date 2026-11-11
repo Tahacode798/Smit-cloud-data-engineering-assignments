@@ -1,0 +1,5 @@
+# RiderDrop Sprint - Key Findings & Financial Investigation Report
+
+1. **Zone Performance & On-Time Rate:** North Nazimabad recorded the highest total parcel volume (258 delivered), but overall on-time delivery rates across all four Karachi zones remain concerning, hovering between 46.51% (North Nazimabad) and 53.88% (Clifton).
+2. **Top Cash Shortfall Riders:** A significant cash collection gap is concentrated among specific riders, with Rider R22 leading the shortfall list at Rs. 76,940, followed closely by R08, R09, R12, and R19 due to delayed or unremitted collections.
+3. **Operational Errors & Smoking Gun Fraud:** Finance must immediately audit 36 operational error parcels (marked in-transit/returned despite having recorded remittances) and recover Rs. 759,440 across 241 delivered parcels where riders logged zero cash remittances.
